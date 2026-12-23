@@ -1,13 +1,16 @@
+<img src=".github/assets/header.png" width="100%" alt="Quiet: a Mac app and Safari extension that hides feeds">
+
 # Quiet
+
+[![Tests](https://github.com/zainnajamkhan/quiet/actions/workflows/tests.yml/badge.svg)](https://github.com/zainnajamkhan/quiet/actions/workflows/tests.yml)
 
 A macOS app and Safari extension. It removes the engagement machinery from sites you still
 need, and blocks the sites and apps you would rather not open at all.
 
 One purchase, no subscription, no accounts, no analytics.
 
-**Status: feature complete for version one, not submitted.** The only hard blocker is a paid
-Apple Developer Program membership. See [KNOWLEDGE-BASE.md](KNOWLEDGE-BASE.md) for the full
-picture, including what is left and the platform facts worth keeping.
+**Status:** feature complete for version one, not released. [KNOWLEDGE-BASE.md](KNOWLEDGE-BASE.md)
+has the full picture and the platform facts worth keeping.
 
 ## What it does
 
@@ -53,7 +56,7 @@ Docs/privacy.md        source of the published privacy policy
 ```
 
 Runs the copy drift guard, ruleset validation against the shipping engine, the Node engine
-tests, and both Swift packages. 182 tests. The JavaScript and Swift engines are checked
+tests, and both Swift packages. 185 tests. The JavaScript and Swift engines are checked
 against the same fixtures so the two implementations cannot quietly disagree.
 
 ## Rule updates
